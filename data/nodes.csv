@@ -1,0 +1,8 @@
+node_id,node_name,node_type,ip_address,segment,criticality
+FW1,Firewall,security,192.168.0.1,Perimeter,high
+R1,Router,router,192.168.1.1,Core,high
+SW1,Main Switch,switch,192.168.1.2,Core,high
+SRV1,Application Server,server,192.168.1.10,Servers,medium
+DB1,Database,database,192.168.1.20,Servers,high
+PC1,Workstation,pc,192.168.1.101,Users,low
+AP1,Access Point,wireless,192.168.1.30,Users,medium

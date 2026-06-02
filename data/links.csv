@@ -1,0 +1,9 @@
+link_id,source_node,target_node,link_type
+L1,FW1,R1,network
+L2,R1,SW1,network
+L3,SW1,SRV1,network
+L4,SW1,DB1,database
+L5,SW1,PC1,access
+L6,SW1,AP1,wireless
+L7,SRV1,DB1,database
+L8,AP1,PC1,wireless
